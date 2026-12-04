@@ -13,7 +13,7 @@ The package automatically registers a middleware in the `web` middleware group t
 
 ## Configuring the screenshot driver
 
-This package uses [spatie/laravel-screenshot](https://github.com/spatie/laravel-screenshot) to take screenshots of your OG image HTML. You can use either Browsershot or Cloudflare to take these screenshots.
+This package uses [spatie/laravel-screenshot](https://github.com/spatie/laravel-screenshot) to take screenshots of your OG image HTML. You can use Browsershot, Cloudflare, or the optional Takumi driver.
 
 ### Browsershot (default)
 
@@ -47,6 +47,10 @@ CLOUDFLARE_ACCOUNT_ID=your-account-id
 ```
 
 You can find your account ID in the Cloudflare dashboard URL (`https://dash.cloudflare.com/<account-id>`). To create an API token, go to [API Tokens](https://dash.cloudflare.com/profile/api-tokens) and create a token with the `Workers Scripts: Edit` permission.
+
+### Takumi
+
+You can render without Chrome or an external service using the optional [Takumi driver](/docs/laravel-og-image/v1/advanced-usage/using-takumi). It requires Takumi CLI 0.3.1. Templates must use embedded or explicitly allowed local stylesheets, images, and fonts. See the driver documentation for installation, registration, and limitations before switching.
 
 ## Publishing the config file
 

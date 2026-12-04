@@ -66,7 +66,7 @@ You can install the package via composer:
 composer require spatie/laravel-og-image
 ```
 
-This package requires [spatie/laravel-screenshot](https://github.com/spatie/laravel-screenshot), which uses Browsershot under the hood. Make sure you have Node.js and a Chrome/Chromium binary installed.
+This package requires [spatie/laravel-screenshot](https://github.com/spatie/laravel-screenshot), which uses Browsershot by default. Make sure you have Node.js and a Chrome/Chromium binary installed, or configure [Cloudflare](https://spatie.be/docs/laravel-og-image/v1/installation-setup#content-cloudflare) or the optional [Takumi driver](https://spatie.be/docs/laravel-og-image/v1/advanced-usage/using-takumi). Takumi renders without Chrome but requires local or embedded assets.
 
 You can optionally publish the config file:
 
@@ -77,7 +77,8 @@ php artisan vendor:publish --tag="og-image-config"
 ## Testing
 
 ```bash
-composer test
+npm install puppeteer @takumi-rs/cli@0.3.1
+PATH="$PWD/node_modules/.bin:$PATH" composer test
 ```
 
 ## Changelog

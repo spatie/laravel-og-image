@@ -5,7 +5,7 @@ weight: 4
 
 By default, the package uses [Browsershot](https://github.com/spatie/browsershot) (headless Chrome) to take screenshots. You can also use Cloudflare's Browser Rendering by calling `useCloudflare()`. See [customizing screenshots](/docs/laravel-og-image/v1/basic-usage/customizing-screenshots) for details.
 
-If neither of these fits your needs, you can create your own screenshot driver.
+The package also includes an optional [Takumi driver](/docs/laravel-og-image/v1/advanced-usage/using-takumi) for rendering without Chrome using local or embedded assets. If none of these fits your needs, you can create your own screenshot driver.
 
 ## Creating a driver
 
