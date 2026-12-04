@@ -2,6 +2,18 @@
 
 All notable changes to `laravel-og-image` will be documented in this file.
 
+## 1.3.3 - 2026-12-04
+
+### What's changed
+
+- Add the optional `TakumiDriver` for generating OG images without Chrome or an external rendering service. Register it through `OgImage::useDriver()`. Browsershot remains the default. (#14)
+- Document Takumi CLI installation, image settings, and local stylesheets, images, and fonts. Takumi does not execute JavaScript or fetch remote assets; filesystem access is opt-in, and missing resources fail generation.
+- Extend CI to PHP 8.6 and test native Takumi rendering. Replace Mockery test doubles with `jasonmccreary/double`. (#11, #13)
+
+See [Using Takumi](https://spatie.be/docs/laravel-og-image/v1/advanced-usage/using-takumi) for setup and limitations.
+
+**Full changelog:** https://github.com/spatie/laravel-og-image/compare/1.3.2...1.3.3
+
 ## 1.3.2 - 2026-10-02
 
 Don't compile user content (like `@each` or `{{ }}` in a title) in the og-image component as Blade (#12)
