@@ -70,6 +70,11 @@ jobs:
       - name: Install Puppeteer with Chromium
         run: npm install puppeteer
 
+      - name: Install Takumi
+        run: |
+          npm install --no-save @takumi-rs/cli@0.3.1
+          echo "$PWD/node_modules/.bin" >> "$GITHUB_PATH"
+
       - name: List Installed Dependencies
         run: composer show -D
 
